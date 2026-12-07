@@ -1,0 +1,57 @@
+{
+  "code": 1,
+  "msg": "数据列表",
+  "page": 1,
+  "pagecount": 1,
+  "limit": "20",
+  "total": 3,
+  "class": [
+    {
+      "type_id": 1,
+      "type_name": "开源动画"
+    },
+    {
+      "type_id": 2,
+      "type_name": "开源科幻"
+    },
+    {
+      "type_id": 3,
+      "type_name": "测试流"
+    }
+  ],
+  "list": [
+    {
+      "vod_id": 1001,
+      "vod_name": "Big Buck Bunny 大雄兔",
+      "type_id": 1,
+      "type_name": "开源动画",
+      "vod_time": "2026-12-07 00:00:00",
+      "vod_remarks": "CC-BY 3.0 · HLS",
+      "vod_pic": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/400px-Big_buck_bunny_poster_big.jpg",
+      "vod_year": "2008",
+      "vod_area": "荷兰"
+    },
+    {
+      "vod_id": 1002,
+      "vod_name": "Tears of Steel 钢铁之泪",
+      "type_id": 2,
+      "type_name": "开源科幻",
+      "vod_time": "2026-12-07 00:00:00",
+      "vod_remarks": "CC-BY 3.0 · HLS",
+      "vod_pic": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tos-poster.png/400px-Tos-poster.png",
+      "vod_year": "2012",
+      "vod_area": "荷兰"
+    },
+    {
+      "vod_id": 1003,
+      "vod_name": "Apple HLS 演示流 Bipbop",
+      "type_id": 3,
+      "type_name": "测试流",
+      "vod_time": "2026-12-07 00:00:00",
+      "vod_remarks": "Apple 官方 · fMP4",
+      "vod_pic": "",
+      "vod_year": "2024",
+      "vod_area": "美国"
+    }
+  ]
+}
